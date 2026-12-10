@@ -9,3 +9,5 @@ dist/
 /artifacts/
 /build.log
 /test.log
+# Claude Code agent worktrees (Agent Control Tower); never commit them
+.claude/worktrees/
